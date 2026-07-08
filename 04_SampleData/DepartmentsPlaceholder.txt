@@ -1,0 +1,2 @@
+Note: All required sample data files exist for this project. If you want extra seed data (more patients/doctors/appointments), add more INSERTs following the existing patterns.
+

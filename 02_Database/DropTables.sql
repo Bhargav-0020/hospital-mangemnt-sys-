@@ -1,0 +1,21 @@
+USE hospital_management;
+
+-- Drop in reverse dependency order
+DROP TABLE IF EXISTS Payments;
+DROP TABLE IF EXISTS Billing;
+DROP TABLE IF EXISTS PrescriptionItems;
+DROP TABLE IF EXISTS Prescriptions;
+DROP TABLE IF EXISTS MedicalRecords;
+DROP TABLE IF EXISTS Pharmacy;
+DROP TABLE IF EXISTS Medicines;
+DROP TABLE IF EXISTS PatientInsurance;
+DROP TABLE IF EXISTS Insurance;
+DROP TABLE IF EXISTS Admissions;
+DROP TABLE IF EXISTS Appointments;
+DROP TABLE IF EXISTS Rooms;
+DROP TABLE IF EXISTS Nurses;
+DROP TABLE IF EXISTS Doctors;
+DROP TABLE IF EXISTS Staff;
+DROP TABLE IF EXISTS Patients;
+DROP TABLE IF EXISTS Departments;
+

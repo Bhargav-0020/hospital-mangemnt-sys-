@@ -1,0 +1,20 @@
+Table,Column,Type,Null,Key,Notes
+Patients,patient_id,INT,NO,PK,Auto-increment identifier
+Patients,first_name,VARCHAR(50),NO,,Patient first name
+Patients,last_name,VARCHAR(50),NO,,Patient last name
+Patients,date_of_birth,DATE,NO,,DOB
+Patients,gender,VARCHAR(10),NO,,Allowed: Male/Female/Other
+Patients,phone,VARCHAR(20),YES,UNIQUE,Contact number
+Patients,email,VARCHAR(100),YES,UNIQUE,Contact email
+Departments,department_id,INT,NO,PK,Auto-increment identifier
+Departments,name,VARCHAR(100),NO,UNIQUE,Department name
+Doctors,doctor_id,INT,NO,PK,Auto-increment identifier
+Doctors,department_id,INT,NO,FK,References Departments
+Appointments,appointment_id,INT,NO,PK,Auto-increment identifier
+Appointments,patient_id,INT,NO,FK,References Patients
+Appointments,doctor_id,INT,NO,FK,References Doctors
+Medicines,medicine_id,INT,NO,PK,Auto-increment identifier
+Prescriptions,prescription_id,INT,NO,PK,Auto-increment identifier
+Billing,bill_id,INT,NO,PK,Auto-increment identifier
+Payments,payment_id,INT,NO,PK,Auto-increment identifier
+
